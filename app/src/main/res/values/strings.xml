@@ -1,35 +1,49 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">مصروفاتي</string>
-    <string name="default_currency">ريال</string>
 
-    <string name="tab_add">تسجيل</string>
-    <string name="tab_month">الشهر</string>
+    <string name="tab_home">الرئيسية</string>
+    <string name="tab_stats">التقارير</string>
     <string name="tab_settings">الإعدادات</string>
 
-    <string name="amount">المبلغ</string>
-    <string name="note">ملاحظة (اختياري)</string>
-    <string name="category">الفئة</string>
-    <string name="save">حفظ المصروف</string>
-    <string name="saved">تم الحفظ ✅</string>
-    <string name="delete">حذف</string>
-
-    <string name="today_total">مصروف اليوم</string>
     <string name="month_total">إجمالي الشهر</string>
-    <string name="today_entries">عمليات اليوم</string>
-    <string name="all_entries">كل عمليات الشهر</string>
+    <string name="operations">عدد العمليات</string>
+    <string name="daily_average">المعدل اليومي</string>
+    <string name="prev_month">الشهر السابق</string>
+    <string name="next_month">الشهر التالي</string>
+
+    <string name="quick_add">إضافة سريعة</string>
+    <string name="amount">المبلغ</string>
+    <string name="note_hint">ملاحظة (اختياري)</string>
+    <string name="save">حفظ</string>
+    <string name="saved">تم الحفظ</string>
+    <string name="enter_amount">أدخل مبلغاً صحيحاً</string>
+
+    <string name="today_expenses">مصروفات اليوم</string>
+    <string name="month_expenses">عمليات الشهر</string>
+    <string name="no_expenses">لا توجد مصروفات بعد</string>
+    <string name="no_expenses_hint">سجّل أول مصروف من الأعلى</string>
+    <string name="delete">حذف</string>
+    <string name="deleted">تم حذف المصروف</string>
+    <string name="undo">تراجع</string>
+
     <string name="by_category">التوزيع حسب الفئة</string>
-    <string name="no_data">لا توجد مصروفات بعد</string>
+    <string name="top_category">أكثر فئة إنفاقاً</string>
 
     <string name="language">اللغة</string>
+    <string name="arabic">العربية</string>
+    <string name="english">English</string>
     <string name="currency">العملة</string>
-    <string name="offline_note">كل بياناتك محفوظة داخل جهازك فقط، والتطبيق يعمل بدون إنترنت.</string>
+    <string name="currency_hint">مثال: ر.ي</string>
+    <string name="about">عن التطبيق</string>
+    <string name="about_body">مصروفاتي يعمل بالكامل على جهازك بدون إنترنت. كل بياناتك محفوظة محلياً ولا تُرسل إلى أي خادم.</string>
 
-    <string name="cat_food">أكل وشرب</string>
+    <string name="cat_food">طعام</string>
     <string name="cat_transport">مواصلات</string>
     <string name="cat_bills">فواتير</string>
     <string name="cat_shopping">تسوق</string>
     <string name="cat_health">صحة</string>
-    <string name="cat_family">أسرة</string>
+    <string name="cat_home">منزل</string>
+    <string name="cat_fun">ترفيه</string>
     <string name="cat_other">أخرى</string>
 </resources>
