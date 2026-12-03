@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مصروفاتي</string>
+    <string name="default_currency">ريال</string>
+
+    <string name="tab_add">تسجيل</string>
+    <string name="tab_month">الشهر</string>
+    <string name="tab_settings">الإعدادات</string>
+
+    <string name="amount">المبلغ</string>
+    <string name="note">ملاحظة (اختياري)</string>
+    <string name="category">الفئة</string>
+    <string name="save">حفظ المصروف</string>
+    <string name="saved">تم الحفظ ✅</string>
+    <string name="delete">حذف</string>
+
+    <string name="today_total">مصروف اليوم</string>
+    <string name="month_total">إجمالي الشهر</string>
+    <string name="today_entries">عمليات اليوم</string>
+    <string name="all_entries">كل عمليات الشهر</string>
+    <string name="by_category">التوزيع حسب الفئة</string>
+    <string name="no_data">لا توجد مصروفات بعد</string>
+
+    <string name="language">اللغة</string>
+    <string name="currency">العملة</string>
+    <string name="offline_note">كل بياناتك محفوظة داخل جهازك فقط، والتطبيق يعمل بدون إنترنت.</string>
+
+    <string name="cat_food">أكل وشرب</string>
+    <string name="cat_transport">مواصلات</string>
+    <string name="cat_bills">فواتير</string>
+    <string name="cat_shopping">تسوق</string>
+    <string name="cat_health">صحة</string>
+    <string name="cat_family">أسرة</string>
+    <string name="cat_other">أخرى</string>
+</resources>
